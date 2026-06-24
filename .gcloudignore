@@ -1,0 +1,27 @@
+# This file defines which files are ignored when uploading source to Google Cloud Build.
+# It is separate from .gitignore so that backend/env.yaml (which contains secrets)
+# is uploaded during deployment but remains ignored by git.
+
+.gcloudignore
+.git
+.gitignore
+
+# Folders and environments
+.venv/
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.env
+__pycache__/
+backend/__pycache__/
+.vite/
+
+# Test files and local images
+test_*.py
+test images/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp

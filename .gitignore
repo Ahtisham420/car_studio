@@ -1,0 +1,36 @@
+.venv/
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.env
+__pycache__/
+backend/__pycache__/
+.vite/
+
+# Local configuration
+env.yaml
+backend/env.yaml
+backend/twitter_session.json
+backend/bahtsold_session.json
+bahtsold_session.json
+
+
+# Test scripts
+test_*.py
+
+# Local test images and output files
+test images/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.zip
+
+# Service account keys (NEVER commit these)
+*-service-account*.json
+wow-car-496713-8ffc25ef4315.json
+
+# Local test/temp data
+dataset_response.json
